@@ -1,748 +1,776 @@
 {
   "meta": {
-    "week": "2026-09-13",
-    "title": "The Lord Is My Shepherd: Jesus Is My Good Shepherd",
-    "verseReference": "Isaiah 40:8",
-    "verseText": "The grass withers and the flowers fall, but the word of our God endures forever.",
-    "theme": "God leads us in every season, caring for us like a good shepherd caring for his sheep.",
-    "spotlightGame": "promised-land",
-    "generatedAt": "2026-09-12T00:00:00.000Z",
+    "week": "2026-10-10",
+    "title": "God Is Ready to Rescue Us",
+    "verseReference": "Daniel 3:17",
+    "verseText": "If we are thrown into the blazing furnace, the God we serve is able to deliver us from it, and he will deliver us from Your Majesty's hand.",
+    "theme": "Shadrach, Meshach, and Abednego trusted God in the fiery furnace, and God was with them and rescued them.",
+    "spotlightGame": "escape-room",
+    "generatedAt": "2026-10-10T08:00:00Z",
     "jeopardyCategories": [
-      "The Shepherd",
-      "Psalm 23",
-      "The Good Shepherd",
-      "Trusting God",
-      "Every Season"
+      "Brave Friends",
+      "Babylon & the King",
+      "Fire & Miracle",
+      "Trust & Courage",
+      "Real Life Faith"
     ]
   },
   "questions": [
     {
       "id": "q1",
-      "text": "Who wrote Psalm 23?",
+      "text": "Who was the king of Babylon in this story?",
       "options": [
         "King David",
-        "Moses",
-        "Noah",
-        "Paul"
+        "King Nebuchadnezzar",
+        "King Solomon",
+        "King Herod"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "difficulty": "easy",
-      "hint": "He was a king who once took care of sheep himself.",
-      "explanation": "King David wrote Psalm 23, along with many other Psalms in the Bible.",
+      "hint": "His name starts with N and is very long!",
+      "explanation": "King Nebuchadnezzar ruled Babylon and built the giant gold statue.",
       "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q2",
-      "text": "Psalm 23 begins, 'The Lord is my ______.'",
+      "text": "Which three men refused to bow down to the king's statue?",
       "options": [
-        "King",
-        "Shepherd",
-        "Friend",
-        "Teacher"
+        "Peter, James, and John",
+        "Moses, Aaron, and Joshua",
+        "Shadrach, Meshach, and Abednego",
+        "Matthew, Mark, and Luke"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": "easy",
-      "hint": "It's someone who cares for sheep.",
-      "explanation": "Psalm 23:1 says, 'The Lord is my shepherd; I shall not want.' God cares for us like a shepherd cares for sheep.",
-      "format": "fill-blank",
+      "hint": "Their names are Shadrach, Meshach, and...",
+      "explanation": "Shadrach, Meshach, and Abednego would not bow because they worshiped only God.",
+      "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q3",
-      "text": "Who is called our Good Shepherd in this lesson?",
+      "text": "What did King Nebuchadnezzar build?",
       "options": [
-        "An angel",
-        "Jesus",
-        "A farmer",
-        "King David"
+        "A giant gold statue",
+        "A tall wooden tower",
+        "A big stone boat",
+        "A silver temple"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": "easy",
-      "hint": "He loves us and takes care of us every day.",
-      "explanation": "Jesus is our Good Shepherd. He takes care of us just like a shepherd takes care of his sheep.",
+      "hint": "It was shiny and very big.",
+      "explanation": "The king built a giant gold statue and wanted everyone to worship it.",
       "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q4",
-      "text": "What does a shepherd do for his sheep?",
+      "text": "What would happen to anyone who refused to bow down to the statue?",
       "options": [
-        "Ignores them",
-        "Protects and cares for them",
-        "Sells them",
-        "Chases them away"
+        "They would pay money",
+        "They would be sent away",
+        "They would be put in jail",
+        "They would be thrown into a blazing furnace"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": "easy",
-      "hint": "Think about keeping the sheep safe.",
-      "explanation": "A shepherd protects and cares for his sheep, just like God protects and cares for us.",
+      "hint": "Think about something very hot!",
+      "explanation": "The king made a law that anyone who refused to bow would be thrown into a blazing furnace.",
       "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q5",
-      "text": "True or False: God leaves us when we are scared.",
+      "text": "How many times hotter than normal did the king order the furnace to be heated?",
       "options": [
-        "True",
-        "True",
-        "False",
-        "False"
-      ],
-      "correctIndex": 2,
-      "difficulty": "easy",
-      "hint": "Remember, God is always with us.",
-      "explanation": "This is False. God never leaves us. Even in the darkest valley, He is always with us.",
-      "format": "true-false",
-      "category": "understanding"
-    },
-    {
-      "id": "q6",
-      "text": "In Psalm 23, God 'makes me lie down in green ______.'",
-      "options": [
-        "mountains",
-        "pastures",
-        "houses",
-        "boats"
+        "Three times",
+        "Seven times",
+        "Ten times",
+        "Twice"
       ],
       "correctIndex": 1,
       "difficulty": "medium",
-      "hint": "It's a grassy place where sheep can rest and eat.",
-      "explanation": "Psalm 23:2 says God 'makes me lie down in green pastures.' This shows God gives us rest and peace.",
-      "format": "fill-blank",
+      "hint": "It's the number of days in a week.",
+      "explanation": "The furnace was heated seven times hotter than normal.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q6",
+      "text": "How many men did the king see walking around in the fire?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Three were thrown in, and one more joined them.",
+      "explanation": "The king saw four men walking in the fire. The fourth looked like a heavenly being.",
+      "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q7",
-      "text": "According to Psalm 23, God 'leads me beside still ______.'",
+      "text": "True or False: Shadrach, Meshach, and Abednego bowed down to the statue when the music played.",
       "options": [
-        "waters",
-        "roads",
-        "trees",
-        "hills"
+        "True",
+        "False",
+        "True",
+        "False"
       ],
-      "correctIndex": 0,
-      "difficulty": "medium",
-      "hint": "It's calm and peaceful, something you can drink.",
-      "explanation": "Psalm 23:2 says God 'leads me beside still waters,' showing that God gives us peace and rest.",
-      "format": "fill-blank",
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "They chose to follow God's commands.",
+      "explanation": "False! Everyone bowed except Shadrach, Meshach, and Abednego.",
+      "format": "true-false",
       "category": "recall"
     },
     {
       "id": "q8",
-      "text": "What does it mean that 'the Lord is my shepherd; I shall not want'?",
+      "text": "True or False: God was with the three men in the furnace.",
       "options": [
-        "We will never have anything",
-        "God gives us what we need",
-        "We should want everything",
-        "Sheep are hungry"
+        "True",
+        "False",
+        "True",
+        "False"
       ],
-      "correctIndex": 1,
-      "difficulty": "medium",
-      "hint": "It's about God providing for us.",
-      "explanation": "'I shall not want' means God provides what we need. Our Shepherd takes care of us.",
-      "format": "multiple-choice",
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Remember the fourth man!",
+      "explanation": "True! God had not abandoned His servants. He was with them in the furnace.",
+      "format": "true-false",
       "category": "understanding"
     },
     {
       "id": "q9",
-      "text": "Which of these is something God provides for us?",
+      "text": "The three men said, \"Our God is able to ______ us from the furnace.\"",
       "options": [
-        "Food, family, and friends",
-        "Only toys",
-        "Nothing at all",
-        "Only money"
+        "rescue",
+        "hide",
+        "feed",
+        "teach"
       ],
       "correctIndex": 0,
       "difficulty": "easy",
-      "hint": "Think of the good things you already have.",
-      "explanation": "God provides many things like food, family, friends, and a home. He gives us what we need.",
-      "format": "multiple-choice",
-      "category": "understanding"
+      "hint": "It's the big idea of the lesson.",
+      "explanation": "They said God is able to rescue them from the furnace.",
+      "format": "fill-blank",
+      "category": "recall"
     },
     {
       "id": "q10",
-      "text": "Psalm 23 says, 'Even though I walk through the darkest valley, I will fear no ______.'",
+      "text": "When the three men walked out of the furnace, their clothes were not ______.",
       "options": [
-        "light",
-        "evil",
-        "sheep",
-        "grass"
+        "washed",
+        "torn",
+        "burned",
+        "changed"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": "medium",
-      "hint": "It means we don't have to be afraid of bad things.",
-      "explanation": "Psalm 23:4 says, 'I will fear no evil, for You are with me.' We don't have to be afraid because God is with us.",
+      "hint": "Think about what fire usually does to clothes.",
+      "explanation": "Their clothes were not burned. God protected them completely.",
       "format": "fill-blank",
       "category": "recall"
     },
     {
       "id": "q11",
-      "text": "Why don't we have to be afraid in the 'darkest valley'?",
+      "text": "Where had God's people been taken from their homeland?",
       "options": [
-        "Because it's not really dark",
-        "Because God is with us",
-        "Because we run away fast",
-        "Because sheep protect us"
+        "Egypt",
+        "Jerusalem",
+        "Rome",
+        "Babylon"
       ],
-      "correctIndex": 1,
-      "difficulty": "medium",
-      "hint": "Who is always beside us?",
-      "explanation": "We don't have to fear because God is with us everywhere, even in scary or hard times.",
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "It's the city where King Nebuchadnezzar ruled.",
+      "explanation": "God's people had been taken from their homeland and brought to Babylon.",
       "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
-      "id": "q12",
-      "text": "What does Psalm 23 mean when it says God 'restores my soul'?",
-      "options": [
-        "God makes us tired",
-        "God helps us when we're tired or sad",
-        "God takes our things",
-        "God hides from us"
-      ],
-      "correctIndex": 1,
-      "difficulty": "hard",
-      "hint": "Think about feeling better after being sad or tired.",
-      "explanation": "'He restores my soul' means God helps us when we are tired, sad, or make mistakes. He makes us feel new again.",
-      "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
-      "id": "q13",
-      "text": "Psalm 23 says God 'leads me in paths of ______.'",
-      "options": [
-        "righteousness",
-        "darkness",
-        "confusion",
-        "sleep"
-      ],
-      "correctIndex": 0,
-      "difficulty": "hard",
-      "hint": "It's a big word that means the right way to go.",
-      "explanation": "Psalm 23:3 says God 'leads me in paths of righteousness.' God always shows us the right way to go.",
-      "format": "fill-blank",
       "category": "recall"
     },
     {
-      "id": "q14",
-      "text": "True or False: David wrote Psalm 23 during one of the scariest, hardest times of his life.",
+      "id": "q12",
+      "text": "What signal told everyone to bow down and worship the statue?",
       "options": [
-        "True",
-        "True",
-        "False",
-        "False"
+        "A bell ringing",
+        "Music playing",
+        "A flag waving",
+        "A loud shout"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "You can hear it, and you might sing along to it!",
+      "explanation": "When people heard the music, they were supposed to bow down and worship the statue.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q13",
+      "text": "Why wouldn't Shadrach, Meshach, and Abednego bow to the statue?",
+      "options": [
+        "God commanded His people to worship Him alone",
+        "They were too tired",
+        "They didn't hear the music",
+        "They didn't like gold"
       ],
       "correctIndex": 0,
       "difficulty": "medium",
-      "hint": "David trusted God even in hard times.",
-      "explanation": "This is True. David wrote Psalm 23 during a hard time in his life, yet he still put his trust completely in God.",
+      "hint": "Think about who deserves worship.",
+      "explanation": "They knew God's commands were more important than the king's commands, and God said to worship Him alone.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q14",
+      "text": "The men said, \"But even if He does not, we will never worship your statue.\" What does this show?",
+      "options": [
+        "They were angry at God",
+        "They trusted God whether or not He rescued them",
+        "They wanted to run away",
+        "They were not sure God was real"
+      ],
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "Their faith did not depend on the outcome.",
+      "explanation": "They trusted God whether He rescued them or not. That is incredible faith.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q15",
+      "text": "True or False: The fourth man in the fire looked like a heavenly being.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "The king was amazed at what he saw.",
+      "explanation": "True! The king said the fourth looked like a heavenly being.",
       "format": "true-false",
       "category": "recall"
     },
     {
-      "id": "q15",
-      "text": "What is this week's BIG IDEA?",
-      "options": [
-        "God only helps grown-ups",
-        "God leads us in every season",
-        "God lives far away",
-        "Sheep are cute"
-      ],
-      "correctIndex": 1,
-      "difficulty": "easy",
-      "hint": "It's about God being with us all year long.",
-      "explanation": "The BIG IDEA is 'God leads us in every season.' No matter how easy or hard life is, God is always there.",
-      "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
       "id": "q16",
-      "text": "The memory verse says, 'The grass withers and the flowers fall, but the word of our God ______ forever.'",
+      "text": "What did King Nebuchadnezzar do after he saw the miracle?",
       "options": [
-        "ends",
-        "endures",
-        "hides",
-        "sleeps"
+        "He built a bigger statue",
+        "He praised God and recognized His power",
+        "He sent the men away",
+        "He made the furnace hotter"
       ],
       "correctIndex": 1,
-      "difficulty": "hard",
-      "hint": "It means God's word lasts and stays forever.",
-      "explanation": "Isaiah 40:8 says God's word 'endures forever.' Everything else changes, but God's word never fails.",
-      "format": "fill-blank",
+      "difficulty": "medium",
+      "hint": "His heart changed about who God is.",
+      "explanation": "King Nebuchadnezzar praised God and recognized His power.",
+      "format": "multiple-choice",
       "category": "recall"
     },
     {
       "id": "q17",
-      "text": "What book of the Bible is the memory verse from?",
+      "text": "True or False: The three men smelled like smoke when they came out of the furnace.",
       "options": [
-        "Isaiah",
-        "Genesis",
-        "Matthew",
-        "Exodus"
+        "True",
+        "False",
+        "True",
+        "False"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": "medium",
-      "hint": "It's an Old Testament prophet's book, chapter 40.",
-      "explanation": "The memory verse is Isaiah 40:8. It reminds us that God's word lasts forever.",
-      "format": "multiple-choice",
+      "hint": "God's rescue was complete!",
+      "explanation": "False! They didn't even smell like smoke. God rescued them completely.",
+      "format": "true-false",
       "category": "recall"
     },
     {
       "id": "q18",
-      "text": "True or False: God takes care of us only on sunny, happy days.",
+      "text": "The big idea of this lesson is: God is ready to ______ us.",
       "options": [
-        "True",
-        "True",
-        "False",
-        "False"
+        "scare",
+        "rescue",
+        "test",
+        "leave"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "difficulty": "easy",
-      "hint": "Think about the BIG IDEA and 'every season.'",
-      "explanation": "This is False. God leads us in every season, including hard and dark days, not just happy ones.",
-      "format": "true-false",
+      "hint": "Think about a lifesaver in our game!",
+      "explanation": "The big idea is that God is ready to rescue us.",
+      "format": "fill-blank",
       "category": "understanding"
     },
     {
       "id": "q19",
-      "text": "When you feel scared at night, what can you remember from Psalm 23?",
+      "text": "Sometimes God rescues us from hard situations, and sometimes He ______.",
       "options": [
-        "Hide and don't tell anyone",
-        "God is always with me",
-        "Nobody can help",
-        "Only sheep are brave"
+        "helps us through them",
+        "forgets about us",
+        "is far away",
+        "wants us to give up"
       ],
-      "correctIndex": 1,
-      "difficulty": "easy",
-      "hint": "God is with us everywhere.",
-      "explanation": "When we are scared, we can remember God is always with us, so we do not have to fear.",
+      "correctIndex": 0,
+      "difficulty": "hard",
+      "hint": "He is always with His people.",
+      "explanation": "Sometimes God rescues us from hard situations, and sometimes He helps us through them, but He is always with His people.",
       "format": "multiple-choice",
-      "category": "application"
+      "category": "understanding"
     },
     {
       "id": "q20",
-      "text": "If a friend at school is feeling sad, how can you be like the Good Shepherd's helper?",
+      "text": "Your friends want you to make fun of another student. What would honoring God look like?",
       "options": [
-        "Ignore them",
-        "Be kind and care for them",
-        "Laugh at them",
-        "Walk away"
+        "Laughing along so they like you",
+        "Staying quiet and walking away",
+        "Being kind and refusing to join in",
+        "Telling everyone else to do it too"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": "medium",
-      "hint": "A shepherd cares for others.",
-      "explanation": "We can show God's love by being kind and caring for others, just like a shepherd cares for the sheep.",
+      "hint": "Think about being kind.",
+      "explanation": "Choosing God's way means being kind to others and refusing to join in, even when it's hard.",
       "format": "multiple-choice",
       "category": "application"
     },
     {
       "id": "q21",
-      "text": "What is a good way to trust God when something feels hard?",
+      "text": "You know the answer on a test and have a chance to cheat. What would honoring God look like?",
       "options": [
-        "Give up right away",
-        "Pray and remember God is with me",
-        "Forget about God",
-        "Complain all day"
+        "Copying just one answer",
+        "Looking at a friend's paper quickly",
+        "Asking a friend to help you cheat",
+        "Doing your own work and being honest"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": "medium",
-      "hint": "David prayed and trusted God in hard times.",
-      "explanation": "We can pray and remember that God is with us, just like David trusted God during hard times.",
+      "hint": "God wants us to be honest.",
+      "explanation": "Honoring God means being honest and doing your own work, even when no one is watching.",
       "format": "multiple-choice",
       "category": "application"
     },
     {
       "id": "q22",
-      "text": "Fill in the blank: 'Surely goodness and ______ will follow me all the days of my life.'",
+      "text": "Your friends laugh at you for praying before lunch. How could you show faith like Shadrach, Meshach, and Abednego?",
       "options": [
-        "love",
-        "fear",
-        "rain",
-        "sleep"
+        "Stop praying so they won't laugh",
+        "Keep praying and trust God, even if it's hard",
+        "Pray only when no one is looking",
+        "Argue with them until they stop"
       ],
-      "correctIndex": 0,
-      "difficulty": "hard",
-      "hint": "God blesses us with this every day.",
-      "explanation": "Psalm 23:6 says, 'Surely goodness and love will follow me all the days of my life.' God blesses us with His love every day.",
-      "format": "fill-blank",
-      "category": "recall"
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "The three men stood strong even when it was scary.",
+      "explanation": "Like the three men, we can stay faithful to God even when others don't understand.",
+      "format": "multiple-choice",
+      "category": "application"
     },
     {
       "id": "q23",
-      "text": "In Psalm 23, God 'prepares a ______ before me.'",
+      "text": "What can you do when you are facing something difficult?",
       "options": [
-        "table",
-        "boat",
-        "mountain",
-        "cloud"
+        "Trust God and ask Him for help",
+        "Pretend nothing is wrong",
+        "Give up right away",
+        "Only count on yourself"
       ],
       "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "God is ready to rescue us.",
+      "explanation": "We can trust God and ask for His help, because He is always with us.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q24",
+      "text": "True or False: Sometimes following God takes courage.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Think about standing alone while everyone else bowed.",
+      "explanation": "True! Trusting and following God sometimes requires courage, just like it did for the three men.",
+      "format": "true-false",
+      "category": "application"
+    },
+    {
+      "id": "q25",
+      "text": "What was true about the three men's hair after the fire?",
+      "options": [
+        "It turned white",
+        "It was cut short",
+        "It was not singed",
+        "It was very messy"
+      ],
+      "correctIndex": 2,
       "difficulty": "medium",
-      "hint": "It's where you might eat a meal.",
-      "explanation": "Psalm 23:5 says, 'You prepare a table before me.' This shows how God provides and blesses us.",
+      "hint": "Singed means slightly burned.",
+      "explanation": "Their hair was not singed. God kept them safe from harm.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q26",
+      "text": "Who reported the three men to King Nebuchadnezzar?",
+      "options": [
+        "Their families",
+        "Some officials",
+        "Their servants",
+        "The fourth man"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "They worked for the king.",
+      "explanation": "Some officials noticed the three men did not bow and reported them to the king.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q27",
+      "text": "When the music played, everyone bowed down except ______ men.",
+      "options": [
+        "two",
+        "five",
+        "four",
+        "three"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "Shadrach, Meshach, and Abednego.",
+      "explanation": "Only three men refused to bow: Shadrach, Meshach, and Abednego.",
       "format": "fill-blank",
       "category": "recall"
     },
     {
-      "id": "q24",
-      "text": "What does the shepherd in Jesus' story do when one sheep gets lost (Luke 15)?",
-      "options": [
-        "Forgets about it",
-        "Goes to find the lost one",
-        "Sells the other sheep",
-        "Stays home"
-      ],
-      "correctIndex": 1,
-      "difficulty": "medium",
-      "hint": "The shepherd searches until he finds it.",
-      "explanation": "In Luke 15:1-7, the shepherd leaves the flock to search for the one lost sheep until he finds it. God cares about every single one of us.",
-      "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
-      "id": "q25",
-      "text": "In the story of the lost sheep, how does the shepherd feel when he finds it?",
-      "options": [
-        "Angry",
-        "Joyful and happy",
-        "Bored",
-        "Sad"
-      ],
-      "correctIndex": 1,
-      "difficulty": "medium",
-      "hint": "He celebrates!",
-      "explanation": "In Luke 15, the shepherd is filled with joy and celebrates when he finds the lost sheep. Heaven rejoices over each person who comes to God.",
-      "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
-      "id": "q26",
-      "text": "True or False: God only cares about big groups of people, not about you as one person.",
-      "options": [
-        "True",
-        "True",
-        "False",
-        "False"
-      ],
-      "correctIndex": 3,
-      "difficulty": "medium",
-      "hint": "Remember the shepherd who looked for ONE lost sheep.",
-      "explanation": "This is False. The story of the lost sheep shows God cares about every single person, even just one.",
-      "format": "true-false",
-      "category": "understanding"
-    },
-    {
-      "id": "q27",
-      "text": "Why can we have peace even when the days get darker in fall?",
-      "options": [
-        "Because winter is fun",
-        "Because God stays near us in every season",
-        "Because leaves are crunchy",
-        "Because we get candy"
-      ],
-      "correctIndex": 1,
-      "difficulty": "medium",
-      "hint": "Think of the BIG IDEA.",
-      "explanation": "We can have peace because God stays near us in every season and leads us, no matter what.",
-      "format": "multiple-choice",
-      "category": "understanding"
-    },
-    {
       "id": "q28",
-      "text": "What is one way you can thank God this week for being your Shepherd?",
+      "text": "What does the fourth man in the fire teach us about God?",
       "options": [
-        "Never talk to Him",
-        "Say a prayer of thanks",
-        "Ignore Him",
-        "Complain"
+        "God is with His people in hard times",
+        "God only helps people who never worry",
+        "God is far away when we are in trouble",
+        "God only helps kings"
       ],
-      "correctIndex": 1,
-      "difficulty": "easy",
-      "hint": "We talk to God through this.",
-      "explanation": "We can say a prayer of thanks to God for being our Good Shepherd who loves and cares for us.",
+      "correctIndex": 0,
+      "difficulty": "hard",
+      "hint": "Remember who was in the furnace with them.",
+      "explanation": "God was with them in the furnace. He is always with His people, even in hard times.",
       "format": "multiple-choice",
-      "category": "application"
+      "category": "understanding"
     },
     {
       "id": "q29",
-      "text": "The lesson's Sticky Point is: 'Jesus is my Good Shepherd, and He always ______ me.'",
+      "text": "What was done to the three men before they were thrown into the flames?",
       "options": [
-        "forgets",
-        "takes care of",
-        "leaves",
-        "loses"
+        "They were given new clothes",
+        "They were asked to sing",
+        "They were tied up",
+        "They were given a final chance to eat"
       ],
-      "correctIndex": 1,
-      "difficulty": "easy",
-      "hint": "It's what a shepherd does for sheep.",
-      "explanation": "The Sticky Point is 'Jesus is my Good Shepherd, and He always takes care of me.'",
-      "format": "fill-blank",
-      "category": "understanding"
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "They could not move freely.",
+      "explanation": "The three men were tied up and thrown into the flames.",
+      "format": "multiple-choice",
+      "category": "recall"
     },
     {
       "id": "q30",
-      "text": "How can you help someone who feels 'lost' or left out, like the lost sheep?",
+      "text": "True or False: Shadrach, Meshach, and Abednego served in King Nebuchadnezzar's government.",
       "options": [
-        "Include them and be their friend",
-        "Point and laugh",
-        "Leave them alone",
-        "Tell them to go away"
+        "True",
+        "False",
+        "True",
+        "False"
       ],
-      "correctIndex": 0,
-      "difficulty": "medium",
-      "hint": "Do what the shepherd did — go after the one.",
-      "explanation": "We can include others and be a good friend, showing the same care the shepherd showed the lost sheep.",
-      "format": "multiple-choice",
-      "category": "application"
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "They lived in a foreign country but stayed faithful to God.",
+      "explanation": "True! They served in the government, yet remained faithful to God.",
+      "format": "true-false",
+      "category": "recall"
     },
     {
       "id": "q31",
-      "text": "True or False: Because God's word 'endures forever,' we can always trust what the Bible says.",
+      "text": "You prayed for something hard to change, but it hasn't changed yet. What can you still do like the three men?",
       "options": [
-        "True",
-        "True",
-        "False",
-        "False"
+        "Decide God doesn't care",
+        "Stop praying",
+        "Keep trusting God because He is with you",
+        "Try to fix it all by yourself"
       ],
-      "correctIndex": 0,
-      "difficulty": "medium",
-      "hint": "Think about the memory verse, Isaiah 40:8.",
-      "explanation": "This is True. Since God's word endures forever, we can always trust and rely on the Bible.",
-      "format": "true-false",
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "Remember: \"But even if He does not...\"",
+      "explanation": "Like the three men, we can keep trusting God whether or not things change right away, because He is always with us.",
+      "format": "multiple-choice",
       "category": "application"
     },
     {
       "id": "q32",
-      "text": "What did David do instead of being afraid during his hard time?",
+      "text": "Why was the king's law a problem for God's people?",
       "options": [
-        "He gave up on God",
-        "He put his trust in God",
-        "He ran away forever",
-        "He stopped praying"
+        "The music was too loud",
+        "The statue was too tall",
+        "The furnace was too hot",
+        "It told them to worship a statue instead of God"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": "medium",
-      "hint": "That's why he could write such a peaceful Psalm.",
-      "explanation": "During his hard time, David put his trust completely in God, which is why he could write Psalm 23.",
+      "hint": "Think about who we should worship.",
+      "explanation": "God had commanded His people to worship Him alone, so bowing to the statue would disobey God.",
       "format": "multiple-choice",
       "category": "understanding"
     },
     {
       "id": "q33",
-      "text": "When you make a mistake, what does the Good Shepherd help you do?",
+      "text": "The three men were thrown into the blazing ______.",
       "options": [
-        "Stay stuck in the mistake",
-        "Find the right way to go",
-        "Hide forever",
-        "Blame others"
+        "river",
+        "furnace",
+        "pit",
+        "cave"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "It's a very hot oven-like place.",
+      "explanation": "They were thrown into the blazing furnace, which was heated seven times hotter than normal.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q34",
+      "text": "True or False: The king made the furnace a normal amount of hot.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
       ],
       "correctIndex": 1,
       "difficulty": "medium",
-      "hint": "Psalm 23 says He leads us in paths of righteousness.",
-      "explanation": "God helps us when we make mistakes and always shows us the right way to go, leading us in paths of righteousness.",
-      "format": "multiple-choice",
-      "category": "application"
+      "hint": "He was furious!",
+      "explanation": "False! The king ordered it heated seven times hotter than normal.",
+      "format": "true-false",
+      "category": "recall"
     }
   ],
   "termPairs": [
     {
-      "term": "Shepherd",
-      "definition": "Someone who protects and cares for sheep",
+      "term": "Nebuchadnezzar",
+      "definition": "The king of Babylon who built the giant gold statue",
       "difficulty": "easy"
     },
     {
-      "term": "Jesus",
-      "definition": "Our Good Shepherd who always takes care of us",
+      "term": "Shadrach, Meshach, and Abednego",
+      "definition": "Three young men who refused to bow to the statue and trusted God",
       "difficulty": "easy"
     },
     {
-      "term": "King David",
-      "definition": "The person who wrote Psalm 23",
+      "term": "Babylon",
+      "definition": "The foreign land where God's people had been taken",
       "difficulty": "easy"
     },
     {
-      "term": "Psalm 23",
-      "definition": "The famous psalm about the Lord being our shepherd",
+      "term": "Golden statue",
+      "definition": "What the king commanded everyone to bow down to and worship",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Furnace",
+      "definition": "The blazing fire where the three men were thrown",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Fourth man",
+      "definition": "The heavenly being who walked with the three men in the fire",
       "difficulty": "medium"
     },
     {
-      "term": "Green pastures",
-      "definition": "The peaceful place where God gives us rest",
+      "term": "Rescue",
+      "definition": "To save someone from danger or harm",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Faithful",
+      "definition": "Staying loyal and trusting God no matter what",
       "difficulty": "medium"
     },
     {
-      "term": "Still waters",
-      "definition": "Calm water beside which God leads us for peace",
+      "term": "Worship",
+      "definition": "Honoring God alone with our hearts and actions",
       "difficulty": "medium"
     },
     {
-      "term": "Darkest valley",
-      "definition": "A scary or hard time when God is still with us",
+      "term": "Courage",
+      "definition": "Being brave to do what is right even when it is scary",
       "difficulty": "medium"
     },
     {
-      "term": "Isaiah 40:8",
-      "definition": "The memory verse about God's word enduring forever",
+      "term": "\"But even if He does not\"",
+      "definition": "Trusting God whether or not He rescues us the way we hope",
       "difficulty": "hard"
     },
     {
-      "term": "Righteousness",
-      "definition": "The right way to go that God leads us in",
-      "difficulty": "hard"
-    },
-    {
-      "term": "Lost sheep",
-      "definition": "The one the shepherd searched for in Luke 15",
+      "term": "Miracle",
+      "definition": "An amazing event that only God can do",
       "difficulty": "medium"
-    },
-    {
-      "term": "God leads us in every season",
-      "definition": "This week's BIG IDEA",
-      "difficulty": "easy"
-    },
-    {
-      "term": "Restores my soul",
-      "definition": "How God helps us when we are tired or sad",
-      "difficulty": "hard"
     }
   ],
   "keyWords": [
     {
-      "word": "SHEPHERD",
-      "hint": "Someone who cares for and protects sheep",
-      "difficulty": "easy"
-    },
-    {
-      "word": "SHEEP",
-      "hint": "The fluffy animals a shepherd watches over",
-      "difficulty": "easy"
-    },
-    {
-      "word": "JESUS",
-      "hint": "Our Good Shepherd who loves us",
-      "difficulty": "easy"
-    },
-    {
-      "word": "DAVID",
-      "hint": "The king who wrote Psalm 23",
-      "difficulty": "easy"
-    },
-    {
-      "word": "PSALM",
-      "hint": "A song or poem in the Bible; Psalm 23 is one",
+      "word": "SHADRACH",
+      "hint": "One of the three men who would not bow to the statue",
       "difficulty": "medium"
     },
     {
-      "word": "PASTURES",
-      "hint": "Green places where God lets us rest",
+      "word": "MESHACH",
+      "hint": "Another of the three faithful friends in the furnace",
       "difficulty": "medium"
     },
     {
-      "word": "WATERS",
-      "hint": "God leads us beside these 'still' ones for peace",
+      "word": "ABEDNEGO",
+      "hint": "The third friend, whose name ends with a G and an O",
+      "difficulty": "hard"
+    },
+    {
+      "word": "NEBUCHADNEZZAR",
+      "hint": "The king who built the gold statue",
+      "difficulty": "hard"
+    },
+    {
+      "word": "BABYLON",
+      "hint": "The foreign land where God's people lived in this story",
       "difficulty": "medium"
     },
     {
-      "word": "VALLEY",
-      "hint": "The 'darkest' place, but God is still with us there",
+      "word": "FURNACE",
+      "hint": "A blazing hot oven where the three men were thrown",
+      "difficulty": "easy"
+    },
+    {
+      "word": "STATUE",
+      "hint": "A giant gold figure the king wanted people to worship",
+      "difficulty": "easy"
+    },
+    {
+      "word": "RESCUE",
+      "hint": "What God is ready to do for us",
+      "difficulty": "easy"
+    },
+    {
+      "word": "FAITHFUL",
+      "hint": "How the three men stayed toward God",
+      "difficulty": "medium"
+    },
+    {
+      "word": "WORSHIP",
+      "hint": "What we give to God alone",
+      "difficulty": "medium"
+    },
+    {
+      "word": "MIRACLE",
+      "hint": "An amazing act of God, like surviving the fire",
+      "difficulty": "medium"
+    },
+    {
+      "word": "COURAGE",
+      "hint": "Bravery needed to stand strong for God",
       "difficulty": "medium"
     },
     {
       "word": "TRUST",
-      "hint": "What David did with God during hard times",
+      "hint": "What the three men had in God, even if He did not rescue them",
       "difficulty": "easy"
     },
     {
-      "word": "PEACE",
-      "hint": "The calm feeling God gives us",
-      "difficulty": "medium"
+      "word": "MUSIC",
+      "hint": "The signal telling everyone to bow down",
+      "difficulty": "easy"
     },
     {
-      "word": "SEASON",
-      "hint": "God leads us in every one of these (like fall)",
-      "difficulty": "medium"
-    },
-    {
-      "word": "RIGHTEOUSNESS",
-      "hint": "The right path God leads us in",
-      "difficulty": "hard"
-    },
-    {
-      "word": "ISAIAH",
-      "hint": "The book of the Bible our memory verse comes from",
-      "difficulty": "hard"
-    },
-    {
-      "word": "ENDURES",
-      "hint": "God's word does this forever",
-      "difficulty": "hard"
+      "word": "FLAMES",
+      "hint": "The fiery heat inside the furnace",
+      "difficulty": "easy"
     }
   ],
   "story": {
-    "summary": "During one of the scariest, hardest times of his life, King David wrote Psalm 23. Instead of being afraid, David trusted God completely. He described God as a Good Shepherd who gives us everything we need, leads us to rest in green pastures and beside still waters, restores us when we are tired or sad, and guides us on the right path. Even when we walk through the darkest valley, we do not have to be afraid, because God is always with us. Jesus is our Good Shepherd, and just like the shepherd in Luke 15 who searched for one lost sheep, He cares for every single one of us. No matter the season, God leads us, provides for us, and blesses us with His love every day.",
+    "summary": "God's people had been taken to Babylon, where Shadrach, Meshach, and Abednego served in King Nebuchadnezzar's government and stayed faithful to God. The king built a giant gold statue and commanded everyone to bow when they heard the music, or be thrown into a blazing furnace. The three men refused, trusting that God was able to rescue them, and even if He did not, they would never worship the statue. The furious king had the furnace heated seven times hotter and the men were thrown in. Then the king saw four men walking in the fire, unharmed, and the fourth looked like a heavenly being. God rescued them, and the king praised God.",
     "scenes": [
       {
-        "title": "The Shepherd Who Provides",
-        "description": "King David, writing during a hard time, calls the Lord his Shepherd. 'The Lord is my shepherd; I shall not want.' God gives us everything we need — food, family, friends, and a home.",
+        "title": "Faithful in Babylon",
+        "description": "God's people were taken from their homeland to Babylon. Shadrach, Meshach, and Abednego served in the king's government but stayed faithful to God.",
         "questionIds": [
-          "q1",
-          "q2",
+          "q11",
+          "q30",
+          "q1"
+        ]
+      },
+      {
+        "title": "The King's Statue",
+        "description": "King Nebuchadnezzar built a giant gold statue and made a law: when the music plays, everyone must bow down and worship it, or be thrown into a blazing furnace.",
+        "questionIds": [
           "q3",
           "q4",
-          "q8",
-          "q9"
-        ]
-      },
-      {
-        "title": "Rest and Peace",
-        "description": "God makes us lie down in green pastures and leads us beside still waters. He restores our soul and leads us in paths of righteousness, giving us rest, peace, and the right way to go.",
-        "questionIds": [
-          "q6",
-          "q7",
           "q12",
-          "q13",
-          "q23"
-        ]
-      },
-      {
-        "title": "Through the Darkest Valley",
-        "description": "Even when we walk through the darkest valley, we will fear no evil, because God is with us. Sometimes we feel scared, but God never leaves us — He is with us everywhere, in every season.",
-        "questionIds": [
-          "q5",
-          "q10",
-          "q11",
-          "q14",
-          "q18",
-          "q27",
           "q32"
         ]
       },
       {
-        "title": "The Good Shepherd Finds the Lost",
-        "description": "Jesus is our Good Shepherd. Like the shepherd in Luke 15 who searched for one lost sheep and celebrated when he found it, Jesus cares about every single one of us and always takes care of us.",
+        "title": "A Difficult Choice",
+        "description": "Everyone bowed except Shadrach, Meshach, and Abednego. Some officials reported them, and the three men trusted God no matter what.",
         "questionIds": [
-          "q24",
-          "q25",
+          "q2",
+          "q7",
+          "q13",
           "q26",
-          "q29",
-          "q30"
+          "q27",
+          "q14"
         ]
       },
       {
-        "title": "God Leads Us in Every Season",
-        "description": "Surely goodness and love will follow us all the days of our life. God's word endures forever, so we can trust Him and thank Him. No matter how easy or hard life is, God leads us in every season.",
+        "title": "Into the Fire",
+        "description": "The furious king ordered the furnace heated seven times hotter. The three men were tied up and thrown into the flames.",
         "questionIds": [
+          "q5",
+          "q29",
+          "q33",
+          "q34"
+        ]
+      },
+      {
+        "title": "An Amazing Miracle",
+        "description": "The king jumped up and saw four men walking in the fire, unharmed. The fourth looked like a heavenly being. God was with them in the furnace.",
+        "questionIds": [
+          "q6",
+          "q8",
           "q15",
+          "q28"
+        ]
+      },
+      {
+        "title": "God's Rescue",
+        "description": "The men came out unharmed with no burned clothes, singed hair, or smell of smoke. King Nebuchadnezzar praised God, and we learn that God is ready to rescue us.",
+        "questionIds": [
+          "q10",
           "q16",
           "q17",
+          "q25",
+          "q18",
           "q19",
           "q20",
           "q21",
           "q22",
-          "q28",
+          "q23",
+          "q24",
           "q31",
-          "q33"
+          "q9"
         ]
       }
     ]

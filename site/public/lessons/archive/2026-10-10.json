@@ -1,0 +1,778 @@
+{
+  "meta": {
+    "week": "2026-10-10",
+    "title": "God Is Ready to Rescue Us",
+    "verseReference": "Daniel 3:17",
+    "verseText": "If we are thrown into the blazing furnace, the God we serve is able to deliver us from it, and he will deliver us from Your Majesty's hand.",
+    "theme": "Shadrach, Meshach, and Abednego trusted God in the fiery furnace, and God was with them and rescued them.",
+    "spotlightGame": "escape-room",
+    "generatedAt": "2026-10-10T08:00:00Z",
+    "jeopardyCategories": [
+      "Brave Friends",
+      "Babylon & the King",
+      "Fire & Miracle",
+      "Trust & Courage",
+      "Real Life Faith"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who was the king of Babylon in this story?",
+      "options": [
+        "King David",
+        "King Nebuchadnezzar",
+        "King Solomon",
+        "King Herod"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "His name starts with N and is very long!",
+      "explanation": "King Nebuchadnezzar ruled Babylon and built the giant gold statue.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q2",
+      "text": "Which three men refused to bow down to the king's statue?",
+      "options": [
+        "Peter, James, and John",
+        "Moses, Aaron, and Joshua",
+        "Shadrach, Meshach, and Abednego",
+        "Matthew, Mark, and Luke"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Their names are Shadrach, Meshach, and...",
+      "explanation": "Shadrach, Meshach, and Abednego would not bow because they worshiped only God.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q3",
+      "text": "What did King Nebuchadnezzar build?",
+      "options": [
+        "A giant gold statue",
+        "A tall wooden tower",
+        "A big stone boat",
+        "A silver temple"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "It was shiny and very big.",
+      "explanation": "The king built a giant gold statue and wanted everyone to worship it.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q4",
+      "text": "What would happen to anyone who refused to bow down to the statue?",
+      "options": [
+        "They would pay money",
+        "They would be sent away",
+        "They would be put in jail",
+        "They would be thrown into a blazing furnace"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "Think about something very hot!",
+      "explanation": "The king made a law that anyone who refused to bow would be thrown into a blazing furnace.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q5",
+      "text": "How many times hotter than normal did the king order the furnace to be heated?",
+      "options": [
+        "Three times",
+        "Seven times",
+        "Ten times",
+        "Twice"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "It's the number of days in a week.",
+      "explanation": "The furnace was heated seven times hotter than normal.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q6",
+      "text": "How many men did the king see walking around in the fire?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Three were thrown in, and one more joined them.",
+      "explanation": "The king saw four men walking in the fire. The fourth looked like a heavenly being.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q7",
+      "text": "True or False: Shadrach, Meshach, and Abednego bowed down to the statue when the music played.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "They chose to follow God's commands.",
+      "explanation": "False! Everyone bowed except Shadrach, Meshach, and Abednego.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q8",
+      "text": "True or False: God was with the three men in the furnace.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Remember the fourth man!",
+      "explanation": "True! God had not abandoned His servants. He was with them in the furnace.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q9",
+      "text": "The three men said, \"Our God is able to ______ us from the furnace.\"",
+      "options": [
+        "rescue",
+        "hide",
+        "feed",
+        "teach"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "It's the big idea of the lesson.",
+      "explanation": "They said God is able to rescue them from the furnace.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q10",
+      "text": "When the three men walked out of the furnace, their clothes were not ______.",
+      "options": [
+        "washed",
+        "torn",
+        "burned",
+        "changed"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Think about what fire usually does to clothes.",
+      "explanation": "Their clothes were not burned. God protected them completely.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q11",
+      "text": "Where had God's people been taken from their homeland?",
+      "options": [
+        "Egypt",
+        "Jerusalem",
+        "Rome",
+        "Babylon"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "It's the city where King Nebuchadnezzar ruled.",
+      "explanation": "God's people had been taken from their homeland and brought to Babylon.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q12",
+      "text": "What signal told everyone to bow down and worship the statue?",
+      "options": [
+        "A bell ringing",
+        "Music playing",
+        "A flag waving",
+        "A loud shout"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "You can hear it, and you might sing along to it!",
+      "explanation": "When people heard the music, they were supposed to bow down and worship the statue.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q13",
+      "text": "Why wouldn't Shadrach, Meshach, and Abednego bow to the statue?",
+      "options": [
+        "God commanded His people to worship Him alone",
+        "They were too tired",
+        "They didn't hear the music",
+        "They didn't like gold"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "Think about who deserves worship.",
+      "explanation": "They knew God's commands were more important than the king's commands, and God said to worship Him alone.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q14",
+      "text": "The men said, \"But even if He does not, we will never worship your statue.\" What does this show?",
+      "options": [
+        "They were angry at God",
+        "They trusted God whether or not He rescued them",
+        "They wanted to run away",
+        "They were not sure God was real"
+      ],
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "Their faith did not depend on the outcome.",
+      "explanation": "They trusted God whether He rescued them or not. That is incredible faith.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q15",
+      "text": "True or False: The fourth man in the fire looked like a heavenly being.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "The king was amazed at what he saw.",
+      "explanation": "True! The king said the fourth looked like a heavenly being.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q16",
+      "text": "What did King Nebuchadnezzar do after he saw the miracle?",
+      "options": [
+        "He built a bigger statue",
+        "He praised God and recognized His power",
+        "He sent the men away",
+        "He made the furnace hotter"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "His heart changed about who God is.",
+      "explanation": "King Nebuchadnezzar praised God and recognized His power.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q17",
+      "text": "True or False: The three men smelled like smoke when they came out of the furnace.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 3,
+      "difficulty": "medium",
+      "hint": "God's rescue was complete!",
+      "explanation": "False! They didn't even smell like smoke. God rescued them completely.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q18",
+      "text": "The big idea of this lesson is: God is ready to ______ us.",
+      "options": [
+        "scare",
+        "rescue",
+        "test",
+        "leave"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Think about a lifesaver in our game!",
+      "explanation": "The big idea is that God is ready to rescue us.",
+      "format": "fill-blank",
+      "category": "understanding"
+    },
+    {
+      "id": "q19",
+      "text": "Sometimes God rescues us from hard situations, and sometimes He ______.",
+      "options": [
+        "helps us through them",
+        "forgets about us",
+        "is far away",
+        "wants us to give up"
+      ],
+      "correctIndex": 0,
+      "difficulty": "hard",
+      "hint": "He is always with His people.",
+      "explanation": "Sometimes God rescues us from hard situations, and sometimes He helps us through them, but He is always with His people.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q20",
+      "text": "Your friends want you to make fun of another student. What would honoring God look like?",
+      "options": [
+        "Laughing along so they like you",
+        "Staying quiet and walking away",
+        "Being kind and refusing to join in",
+        "Telling everyone else to do it too"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Think about being kind.",
+      "explanation": "Choosing God's way means being kind to others and refusing to join in, even when it's hard.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q21",
+      "text": "You know the answer on a test and have a chance to cheat. What would honoring God look like?",
+      "options": [
+        "Copying just one answer",
+        "Looking at a friend's paper quickly",
+        "Asking a friend to help you cheat",
+        "Doing your own work and being honest"
+      ],
+      "correctIndex": 3,
+      "difficulty": "medium",
+      "hint": "God wants us to be honest.",
+      "explanation": "Honoring God means being honest and doing your own work, even when no one is watching.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q22",
+      "text": "Your friends laugh at you for praying before lunch. How could you show faith like Shadrach, Meshach, and Abednego?",
+      "options": [
+        "Stop praying so they won't laugh",
+        "Keep praying and trust God, even if it's hard",
+        "Pray only when no one is looking",
+        "Argue with them until they stop"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "The three men stood strong even when it was scary.",
+      "explanation": "Like the three men, we can stay faithful to God even when others don't understand.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q23",
+      "text": "What can you do when you are facing something difficult?",
+      "options": [
+        "Trust God and ask Him for help",
+        "Pretend nothing is wrong",
+        "Give up right away",
+        "Only count on yourself"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "God is ready to rescue us.",
+      "explanation": "We can trust God and ask for His help, because He is always with us.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q24",
+      "text": "True or False: Sometimes following God takes courage.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Think about standing alone while everyone else bowed.",
+      "explanation": "True! Trusting and following God sometimes requires courage, just like it did for the three men.",
+      "format": "true-false",
+      "category": "application"
+    },
+    {
+      "id": "q25",
+      "text": "What was true about the three men's hair after the fire?",
+      "options": [
+        "It turned white",
+        "It was cut short",
+        "It was not singed",
+        "It was very messy"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Singed means slightly burned.",
+      "explanation": "Their hair was not singed. God kept them safe from harm.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q26",
+      "text": "Who reported the three men to King Nebuchadnezzar?",
+      "options": [
+        "Their families",
+        "Some officials",
+        "Their servants",
+        "The fourth man"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "They worked for the king.",
+      "explanation": "Some officials noticed the three men did not bow and reported them to the king.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q27",
+      "text": "When the music played, everyone bowed down except ______ men.",
+      "options": [
+        "two",
+        "five",
+        "four",
+        "three"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "Shadrach, Meshach, and Abednego.",
+      "explanation": "Only three men refused to bow: Shadrach, Meshach, and Abednego.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q28",
+      "text": "What does the fourth man in the fire teach us about God?",
+      "options": [
+        "God is with His people in hard times",
+        "God only helps people who never worry",
+        "God is far away when we are in trouble",
+        "God only helps kings"
+      ],
+      "correctIndex": 0,
+      "difficulty": "hard",
+      "hint": "Remember who was in the furnace with them.",
+      "explanation": "God was with them in the furnace. He is always with His people, even in hard times.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q29",
+      "text": "What was done to the three men before they were thrown into the flames?",
+      "options": [
+        "They were given new clothes",
+        "They were asked to sing",
+        "They were tied up",
+        "They were given a final chance to eat"
+      ],
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "They could not move freely.",
+      "explanation": "The three men were tied up and thrown into the flames.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q30",
+      "text": "True or False: Shadrach, Meshach, and Abednego served in King Nebuchadnezzar's government.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "They lived in a foreign country but stayed faithful to God.",
+      "explanation": "True! They served in the government, yet remained faithful to God.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q31",
+      "text": "You prayed for something hard to change, but it hasn't changed yet. What can you still do like the three men?",
+      "options": [
+        "Decide God doesn't care",
+        "Stop praying",
+        "Keep trusting God because He is with you",
+        "Try to fix it all by yourself"
+      ],
+      "correctIndex": 2,
+      "difficulty": "hard",
+      "hint": "Remember: \"But even if He does not...\"",
+      "explanation": "Like the three men, we can keep trusting God whether or not things change right away, because He is always with us.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q32",
+      "text": "Why was the king's law a problem for God's people?",
+      "options": [
+        "The music was too loud",
+        "The statue was too tall",
+        "The furnace was too hot",
+        "It told them to worship a statue instead of God"
+      ],
+      "correctIndex": 3,
+      "difficulty": "medium",
+      "hint": "Think about who we should worship.",
+      "explanation": "God had commanded His people to worship Him alone, so bowing to the statue would disobey God.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q33",
+      "text": "The three men were thrown into the blazing ______.",
+      "options": [
+        "river",
+        "furnace",
+        "pit",
+        "cave"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "It's a very hot oven-like place.",
+      "explanation": "They were thrown into the blazing furnace, which was heated seven times hotter than normal.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q34",
+      "text": "True or False: The king made the furnace a normal amount of hot.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "He was furious!",
+      "explanation": "False! The king ordered it heated seven times hotter than normal.",
+      "format": "true-false",
+      "category": "recall"
+    }
+  ],
+  "termPairs": [
+    {
+      "term": "Nebuchadnezzar",
+      "definition": "The king of Babylon who built the giant gold statue",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Shadrach, Meshach, and Abednego",
+      "definition": "Three young men who refused to bow to the statue and trusted God",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Babylon",
+      "definition": "The foreign land where God's people had been taken",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Golden statue",
+      "definition": "What the king commanded everyone to bow down to and worship",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Furnace",
+      "definition": "The blazing fire where the three men were thrown",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Fourth man",
+      "definition": "The heavenly being who walked with the three men in the fire",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Rescue",
+      "definition": "To save someone from danger or harm",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Faithful",
+      "definition": "Staying loyal and trusting God no matter what",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Worship",
+      "definition": "Honoring God alone with our hearts and actions",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Courage",
+      "definition": "Being brave to do what is right even when it is scary",
+      "difficulty": "medium"
+    },
+    {
+      "term": "\"But even if He does not\"",
+      "definition": "Trusting God whether or not He rescues us the way we hope",
+      "difficulty": "hard"
+    },
+    {
+      "term": "Miracle",
+      "definition": "An amazing event that only God can do",
+      "difficulty": "medium"
+    }
+  ],
+  "keyWords": [
+    {
+      "word": "SHADRACH",
+      "hint": "One of the three men who would not bow to the statue",
+      "difficulty": "medium"
+    },
+    {
+      "word": "MESHACH",
+      "hint": "Another of the three faithful friends in the furnace",
+      "difficulty": "medium"
+    },
+    {
+      "word": "ABEDNEGO",
+      "hint": "The third friend, whose name ends with a G and an O",
+      "difficulty": "hard"
+    },
+    {
+      "word": "NEBUCHADNEZZAR",
+      "hint": "The king who built the gold statue",
+      "difficulty": "hard"
+    },
+    {
+      "word": "BABYLON",
+      "hint": "The foreign land where God's people lived in this story",
+      "difficulty": "medium"
+    },
+    {
+      "word": "FURNACE",
+      "hint": "A blazing hot oven where the three men were thrown",
+      "difficulty": "easy"
+    },
+    {
+      "word": "STATUE",
+      "hint": "A giant gold figure the king wanted people to worship",
+      "difficulty": "easy"
+    },
+    {
+      "word": "RESCUE",
+      "hint": "What God is ready to do for us",
+      "difficulty": "easy"
+    },
+    {
+      "word": "FAITHFUL",
+      "hint": "How the three men stayed toward God",
+      "difficulty": "medium"
+    },
+    {
+      "word": "WORSHIP",
+      "hint": "What we give to God alone",
+      "difficulty": "medium"
+    },
+    {
+      "word": "MIRACLE",
+      "hint": "An amazing act of God, like surviving the fire",
+      "difficulty": "medium"
+    },
+    {
+      "word": "COURAGE",
+      "hint": "Bravery needed to stand strong for God",
+      "difficulty": "medium"
+    },
+    {
+      "word": "TRUST",
+      "hint": "What the three men had in God, even if He did not rescue them",
+      "difficulty": "easy"
+    },
+    {
+      "word": "MUSIC",
+      "hint": "The signal telling everyone to bow down",
+      "difficulty": "easy"
+    },
+    {
+      "word": "FLAMES",
+      "hint": "The fiery heat inside the furnace",
+      "difficulty": "easy"
+    }
+  ],
+  "story": {
+    "summary": "God's people had been taken to Babylon, where Shadrach, Meshach, and Abednego served in King Nebuchadnezzar's government and stayed faithful to God. The king built a giant gold statue and commanded everyone to bow when they heard the music, or be thrown into a blazing furnace. The three men refused, trusting that God was able to rescue them, and even if He did not, they would never worship the statue. The furious king had the furnace heated seven times hotter and the men were thrown in. Then the king saw four men walking in the fire, unharmed, and the fourth looked like a heavenly being. God rescued them, and the king praised God.",
+    "scenes": [
+      {
+        "title": "Faithful in Babylon",
+        "description": "God's people were taken from their homeland to Babylon. Shadrach, Meshach, and Abednego served in the king's government but stayed faithful to God.",
+        "questionIds": [
+          "q11",
+          "q30",
+          "q1"
+        ]
+      },
+      {
+        "title": "The King's Statue",
+        "description": "King Nebuchadnezzar built a giant gold statue and made a law: when the music plays, everyone must bow down and worship it, or be thrown into a blazing furnace.",
+        "questionIds": [
+          "q3",
+          "q4",
+          "q12",
+          "q32"
+        ]
+      },
+      {
+        "title": "A Difficult Choice",
+        "description": "Everyone bowed except Shadrach, Meshach, and Abednego. Some officials reported them, and the three men trusted God no matter what.",
+        "questionIds": [
+          "q2",
+          "q7",
+          "q13",
+          "q26",
+          "q27",
+          "q14"
+        ]
+      },
+      {
+        "title": "Into the Fire",
+        "description": "The furious king ordered the furnace heated seven times hotter. The three men were tied up and thrown into the flames.",
+        "questionIds": [
+          "q5",
+          "q29",
+          "q33",
+          "q34"
+        ]
+      },
+      {
+        "title": "An Amazing Miracle",
+        "description": "The king jumped up and saw four men walking in the fire, unharmed. The fourth looked like a heavenly being. God was with them in the furnace.",
+        "questionIds": [
+          "q6",
+          "q8",
+          "q15",
+          "q28"
+        ]
+      },
+      {
+        "title": "God's Rescue",
+        "description": "The men came out unharmed with no burned clothes, singed hair, or smell of smoke. King Nebuchadnezzar praised God, and we learn that God is ready to rescue us.",
+        "questionIds": [
+          "q10",
+          "q16",
+          "q17",
+          "q25",
+          "q18",
+          "q19",
+          "q20",
+          "q21",
+          "q22",
+          "q23",
+          "q24",
+          "q31",
+          "q9"
+        ]
+      }
+    ]
+  }
+}
