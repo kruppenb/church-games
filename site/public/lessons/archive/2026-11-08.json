@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "week": "2026-11-08",
+    "title": "Nothing Will Turn Me Away From God",
+    "verseReference": "Proverbs 15:3",
+    "verseText": "The eyes of the Lord are everywhere, keeping watch on the wicked and the good.",
+    "theme": "Like Mordecai, we stay faithful to God no matter what tries to turn us away.",
+    "spotlightGame": "escape-room",
+    "generatedAt": "2026-11-07T12:00:00.000Z",
+    "jeopardyCategories": [
+      "Secret Agents",
+      "Haman's Plot",
+      "Memory Verse",
+      "Big Idea",
+      "Mission Challenge"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who was the Queen of Persia in our story?",
+      "options": [
+        "Haman",
+        "Mordecai",
+        "Esther",
+        "Deborah"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "She wore a crown on our I-Spy sheet.",
+      "explanation": "Esther was the queen, and she and Mordecai were Jewish.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q2",
+      "text": "Who was Esther's cousin?",
+      "options": [
+        "Haman",
+        "Mordecai",
+        "Samuel",
+        "Daniel"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "He was near the king's gate.",
+      "explanation": "Mordecai was Esther's cousin and he stayed faithful to God.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q3",
+      "text": "Which man did the king give a very important job?",
+      "options": [
+        "Haman",
+        "Mordecai",
+        "Moses",
+        "Peter"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "He was the angry man holding a staff on our worksheet.",
+      "explanation": "The king gave Haman an important job, and the king trusted him a lot.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q4",
+      "text": "What did the king's workers do to show honor to Haman?",
+      "options": [
+        "Sang a song",
+        "Gave him a gift",
+        "Waved a flag",
+        "Bowed down"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "You bend forward to do it.",
+      "explanation": "The king told his workers to bow down to Haman as a way to show honor.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q5",
+      "text": "Mordecai did not ____ down to Haman.",
+      "options": [
+        "sit",
+        "bow",
+        "jump",
+        "sleep"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Bending forward shows honor.",
+      "explanation": "Mordecai refused to bow down to Haman.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q6",
+      "text": "How did Haman feel when Mordecai would not bow?",
+      "options": [
+        "Happy",
+        "Sleepy",
+        "Very angry",
+        "Thankful"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Think of the angry face we made.",
+      "explanation": "Haman was very angry because Mordecai would not bow to him.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q7",
+      "text": "True or False: Mordecai bowed down to Haman.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Remember what Mordecai refused to do.",
+      "explanation": "False. Mordecai did not bow down to Haman.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q8",
+      "text": "True or False: Esther and Mordecai were Jewish.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "They belonged to God's people.",
+      "explanation": "True. Esther and Mordecai both belonged to the Jewish people.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q9",
+      "text": "Where was Mordecai during our story?",
+      "options": [
+        "On a ship",
+        "In a desert",
+        "Near the king's gate",
+        "On a mountain"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "It was a place at the palace entrance.",
+      "explanation": "Mordecai was near the king's gate.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q10",
+      "text": "What did Haman want to do because he was angry?",
+      "options": [
+        "Say sorry to Mordecai",
+        "Hurt Mordecai and all the Jewish families",
+        "Give Mordecai a gift",
+        "Leave the kingdom"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "It was a terrible choice.",
+      "explanation": "Haman made a terrible choice. He wanted to hurt Mordecai and all the Jewish families in the kingdom.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q11",
+      "text": "Our Big Idea: Nothing will turn me away from ____.",
+      "options": [
+        "school",
+        "home",
+        "games",
+        "God"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "Mordecai trusted Him.",
+      "explanation": "The Big Idea is that nothing will turn me away from God.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q12",
+      "text": "The eyes of the Lord are everywhere, keeping watch on the wicked and the ____.",
+      "options": [
+        "good",
+        "small",
+        "tall",
+        "rich"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "The opposite of wicked.",
+      "explanation": "Proverbs 15:3 says God keeps watch on the wicked and the good.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q13",
+      "text": "Which verse is our new memory verse this month?",
+      "options": [
+        "John 3:16",
+        "Proverbs 15:3",
+        "Psalm 23:1",
+        "Genesis 1:1"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "It is in the book of Proverbs.",
+      "explanation": "Our memory verse is Proverbs 15:3 (NIV).",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q14",
+      "text": "According to our lesson, why didn't Mordecai bow down to Haman?",
+      "options": [
+        "He was tired",
+        "He was scared",
+        "He only worshipped God",
+        "He did not see Haman"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Think about who Mordecai trusted most.",
+      "explanation": "Our lesson teaches that Mordecai only worshipped God. The Bible passage does not spell out his exact reason.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q15",
+      "text": "True or False: Feeling angry is the same as choosing to hurt someone.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 3,
+      "difficulty": "medium",
+      "hint": "We can stop before we act.",
+      "explanation": "False. Feeling angry is not the same as choosing to hurt someone. We can choose kindness.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q16",
+      "text": "Was Haman's plan right or wrong?",
+      "options": [
+        "Right, because he was important",
+        "Right, because he was angry",
+        "Wrong, and it was not Mordecai's fault",
+        "Wrong, but it was Mordecai's fault"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "No one deserves to be hurt because of who they are.",
+      "explanation": "Haman's plan was wrong, and it was not Mordecai's fault.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q17",
+      "text": "What can we say whenever something tries to turn us away from God?",
+      "options": [
+        "No, we only worship God!",
+        "Maybe later.",
+        "I do not know.",
+        "Okay, just this once."
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Mordecai stood firm.",
+      "explanation": "We can say, \"No, we only worship God!\"",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q18",
+      "text": "If someone is being hurt, what is a good thing to do?",
+      "options": [
+        "Ignore it",
+        "Tell a parent, teacher, or trusted grown-up",
+        "Hurt them back",
+        "Keep it a secret"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Trusted grown-ups can help.",
+      "explanation": "We can choose kindness and get help from a parent, teacher, or other trusted grown-up.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q19",
+      "text": "When you feel angry, what can you do before you act?",
+      "options": [
+        "Yell louder",
+        "Run away",
+        "Stop and take a slow breath",
+        "Hit a pillow at someone"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Relax your face and breathe.",
+      "explanation": "When we feel angry, we can stop and take a slow breath before we act.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q20",
+      "text": "Friends want you to do something that does not honor God. What is the best choice?",
+      "options": [
+        "Go along so they like you",
+        "Say no and choose God's way",
+        "Pretend you did not hear",
+        "Do it only once"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "Remember the Big Idea.",
+      "explanation": "Like Mordecai, we can choose God's way even when it is hard.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q21",
+      "text": "What are some things we can push away this week to stay faithful to God?",
+      "options": [
+        "Church and prayer",
+        "Distractions that pull us from God",
+        "Our family",
+        "Our Bible"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "The prayer asked for strength to turn away from these.",
+      "explanation": "We can push away distractions that try to turn us away from God.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q22",
+      "text": "What can you do if you notice you are starting to turn away from God?",
+      "options": [
+        "Pray and turn back toward God",
+        "Give up on God",
+        "Hide from God",
+        "Wait until you are grown up"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "We can talk to God anytime.",
+      "explanation": "We can pray, ask God for help, and choose to turn back toward Him.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q23",
+      "text": "Proverbs 15:3 tells us that the eyes of the Lord are everywhere. What does this mean?",
+      "options": [
+        "God is far away",
+        "God sees everything and is always watching over us",
+        "God only sees church",
+        "God cannot see us"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Everywhere means all places.",
+      "explanation": "God sees everything, and He is with us even during challenging times.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q24",
+      "text": "True or False: The Bible passage tells us exactly why Mordecai refused to bow.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Read the instructions about the passage.",
+      "explanation": "False. The passage does not explain exactly why Mordecai refused. We learn from his example of staying faithful.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q25",
+      "text": "True or False: Haman's plan was Mordecai's fault.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "Who made the terrible choice?",
+      "explanation": "False. Haman chose a wrong plan. It was not Mordecai's fault.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q26",
+      "text": "What did the other workers do when Mordecai would not bow?",
+      "options": [
+        "Asked him about it again and again",
+        "Bowed twice as low",
+        "Gave him a prize",
+        "Laughed and left"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "They asked more than once.",
+      "explanation": "The workers asked Mordecai again and again, but he still would not bow. Then they told Haman.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q27",
+      "text": "What did Haman do because Mordecai made him angry?",
+      "options": [
+        "He moved away",
+        "He told the king to make a new rule to get rid of Mordecai and his people",
+        "He asked Mordecai to dinner",
+        "He wrote a song"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "An order went out across the kingdom.",
+      "explanation": "Haman got the king to agree to his plan, and an order went out that put the Jewish families in danger.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q28",
+      "text": "Who told Haman that Mordecai would not bow?",
+      "options": [
+        "Esther",
+        "The king's workers",
+        "A traveling spy",
+        "The queen's cousin"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "They were the same people who bowed to Haman.",
+      "explanation": "The king's workers told Haman after Mordecai kept refusing to bow.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q29",
+      "text": "Which Bible book tells the story of Haman's plot against God's people?",
+      "options": [
+        "Esther",
+        "Ruth",
+        "Jonah",
+        "Acts"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "It is named after the queen.",
+      "explanation": "The story is found in Esther 3:1-15.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q30",
+      "text": "What happened to the Jewish families after the order went out?",
+      "options": [
+        "They became rich",
+        "They were in danger",
+        "They moved to a new land right away",
+        "They were made kings"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "Haman's plan was dangerous.",
+      "explanation": "The order put the Jewish families in danger.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q31",
+      "text": "Spies stay focused and committed even when a mission is risky. How was Mordecai like a spy?",
+      "options": [
+        "He wore a disguise",
+        "He stayed faithful to God even in danger",
+        "He ran away from the king",
+        "He kept it secret from everyone"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Think about his faith never wavering.",
+      "explanation": "Mordecai's faith in God never wavered, even when he faced great danger.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q32",
+      "text": "Give me the strength to turn away from distractions, but never turn away from ____.",
+      "options": [
+        "my friends",
+        "my toys",
+        "you, God",
+        "my chores"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "This is from our closing prayer.",
+      "explanation": "Our prayer asks God for strength to never turn away from Him.",
+      "format": "fill-blank",
+      "category": "application"
+    },
+    {
+      "id": "q33",
+      "text": "Which is a way to choose God on purpose this week?",
+      "options": [
+        "Skip praying when busy",
+        "Spend time reading the Bible and praying",
+        "Only think about games",
+        "Wait for someone else to choose"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "We make choices about how we spend our time.",
+      "explanation": "We choose God on purpose by spending time with Him in prayer and His Word.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q34",
+      "text": "True or False: God can help us stay faithful when things are hard.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Our prayer says God is always with us.",
+      "explanation": "True. God is always with us, even during challenging times, and gives us strength.",
+      "format": "true-false",
+      "category": "application"
+    }
+  ],
+  "termPairs": [
+    {
+      "term": "Esther",
+      "definition": "The Jewish queen of Persia",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Mordecai",
+      "definition": "Esther's cousin who refused to bow to Haman",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Haman",
+      "definition": "The man with an important job who made an evil plot",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Bow",
+      "definition": "Bending forward to show honor",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Big Idea",
+      "definition": "Nothing will turn me away from God",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Proverbs 15:3",
+      "definition": "The eyes of the Lord are everywhere",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Esther 3:1-15",
+      "definition": "Bible passage where Haman plots against God's people",
+      "difficulty": "medium"
+    },
+    {
+      "term": "The King's Gate",
+      "definition": "Where Mordecai was during the story",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Jewish People",
+      "definition": "God's people, including Esther and Mordecai",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Faithful",
+      "definition": "Staying true to God no matter what",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Distraction",
+      "definition": "Something that tries to turn us away from God",
+      "difficulty": "hard"
+    },
+    {
+      "term": "Trusted Grown-up",
+      "definition": "A parent or teacher who can help when someone is hurt",
+      "difficulty": "hard"
+    }
+  ],
+  "keyWords": [
+    {
+      "word": "ESTHER",
+      "hint": "The Jewish queen of Persia",
+      "difficulty": "easy"
+    },
+    {
+      "word": "MORDECAI",
+      "hint": "Esther's cousin who stayed faithful",
+      "difficulty": "medium"
+    },
+    {
+      "word": "HAMAN",
+      "hint": "The angry man who made an evil plot",
+      "difficulty": "easy"
+    },
+    {
+      "word": "PERSIA",
+      "hint": "The kingdom where Esther was queen",
+      "difficulty": "medium"
+    },
+    {
+      "word": "QUEEN",
+      "hint": "Esther wore a crown as this",
+      "difficulty": "easy"
+    },
+    {
+      "word": "KING",
+      "hint": "He gave Haman an important job",
+      "difficulty": "easy"
+    },
+    {
+      "word": "BOW",
+      "hint": "Bend forward to show honor",
+      "difficulty": "easy"
+    },
+    {
+      "word": "GATE",
+      "hint": "Where Mordecai was near the palace",
+      "difficulty": "easy"
+    },
+    {
+      "word": "JEWISH",
+      "hint": "The people Esther and Mordecai belonged to",
+      "difficulty": "medium"
+    },
+    {
+      "word": "FAITHFUL",
+      "hint": "Staying true to God no matter what",
+      "difficulty": "medium"
+    },
+    {
+      "word": "WORSHIP",
+      "hint": "What Mordecai only did for God",
+      "difficulty": "medium"
+    },
+    {
+      "word": "ANGRY",
+      "hint": "How Haman felt about Mordecai",
+      "difficulty": "easy"
+    },
+    {
+      "word": "PLOT",
+      "hint": "A bad secret plan, like Haman's",
+      "difficulty": "medium"
+    },
+    {
+      "word": "DISTRACTION",
+      "hint": "Something that pulls our attention away from God",
+      "difficulty": "hard"
+    },
+    {
+      "word": "PROVERBS",
+      "hint": "The book of our memory verse",
+      "difficulty": "hard"
+    },
+    {
+      "word": "COURAGE",
+      "hint": "Bravery to do right even in danger",
+      "difficulty": "hard"
+    }
+  ],
+  "story": {
+    "summary": "Esther was the queen of Persia, and her cousin Mordecai was near the king's gate. Both were Jewish. The king gave Haman an important job and told his workers to bow to him, but Mordecai would not bow. When the workers told Haman, he became very angry and chose to hurt Mordecai and all the Jewish families. He got the king to agree, and an order went out that put God's people in danger. Mordecai's faith in God never wavered, reminding us that nothing will turn us away from God.",
+    "scenes": [
+      {
+        "title": "The Queen and the Gate",
+        "description": "Esther is queen of Persia, and her cousin Mordecai is near the king's gate. They both belong to the Jewish people.",
+        "questionIds": [
+          "q1",
+          "q2",
+          "q8",
+          "q9",
+          "q29"
+        ]
+      },
+      {
+        "title": "Haman's Big Job",
+        "description": "The king gives Haman an important job and tells his workers to bow down to him to show honor.",
+        "questionIds": [
+          "q3",
+          "q4",
+          "q28"
+        ]
+      },
+      {
+        "title": "Mordecai Will Not Bow",
+        "description": "Mordecai does not bow. The workers ask him again and again, but he still refuses. Our lesson teaches that he only worshipped God.",
+        "questionIds": [
+          "q5",
+          "q7",
+          "q14",
+          "q24",
+          "q26"
+        ]
+      },
+      {
+        "title": "Haman's Angry Plan",
+        "description": "Haman becomes very angry and makes a terrible choice. He gets the king to agree to a plan, and an order goes out that puts the Jewish families in danger. The plan was wrong and not Mordecai's fault.",
+        "questionIds": [
+          "q6",
+          "q10",
+          "q15",
+          "q16",
+          "q25",
+          "q27",
+          "q30"
+        ]
+      },
+      {
+        "title": "Nothing Will Turn Me Away",
+        "description": "Mordecai's faith never wavered. We can choose kindness, get help from trusted grown-ups, and say no, we only worship God.",
+        "questionIds": [
+          "q11",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q22",
+          "q31",
+          "q32"
+        ]
+      }
+    ]
+  }
+}
