@@ -1,0 +1,766 @@
+{
+  "meta": {
+    "week": "2026-12-23",
+    "title": "Merry Christmas Eve: Jesus Is God's Greatest Gift",
+    "verseReference": "Luke 2:11",
+    "verseText": "Today in the town of David a Savior has been born to you; he is the Messiah, the Lord.",
+    "theme": "Jesus is God's greatest gift, sent because He loves us and came to be our Savior.",
+    "spotlightGame": "escape-room",
+    "generatedAt": "2026-12-22T12:00:00.000Z",
+    "jeopardyCategories": [
+      "Christmas People",
+      "Bethlehem Places",
+      "Angels & Shepherds",
+      "Big Idea",
+      "Share the Joy"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Who is God's greatest gift?",
+      "options": [
+        "Jesus",
+        "A shepherd",
+        "An angel",
+        "A star"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "It's our Big Idea this week!",
+      "explanation": "Jesus is God's greatest gift to us because He came to be our Savior.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q2",
+      "text": "What town did Mary and Joseph travel to?",
+      "options": [
+        "Jerusalem",
+        "Nazareth",
+        "Bethlehem",
+        "Egypt"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "Jesus was born in this town.",
+      "explanation": "Mary and Joseph traveled to Bethlehem to be counted.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q3",
+      "text": "Where did Mary lay baby Jesus?",
+      "options": [
+        "In a golden bed",
+        "In a manger",
+        "On a rock",
+        "In a tent"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "It's a feeding trough for animals.",
+      "explanation": "Mary wrapped Jesus in cloths and laid Him in a manger.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q4",
+      "text": "Who appeared to the shepherds in the field?",
+      "options": [
+        "A king",
+        "A soldier",
+        "A prophet",
+        "An angel"
+      ],
+      "correctIndex": 3,
+      "difficulty": "easy",
+      "hint": "This messenger came from heaven.",
+      "explanation": "An angel appeared to the shepherds with good news that Jesus was born.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q5",
+      "text": "True or False: Jesus was born in a fancy palace.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Think about where animals were kept.",
+      "explanation": "False! Jesus was born in a place where animals were kept, because the town was too busy.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q6",
+      "text": "True or False: The shepherds were watching their sheep when the angel appeared.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "It happened at night in the fields.",
+      "explanation": "True! The shepherds were in the fields watching their sheep that very night.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q7",
+      "text": "Mary wrapped baby Jesus in ______ and laid Him in a manger.",
+      "options": [
+        "blankets of gold",
+        "cloths",
+        "leaves",
+        "wool coats"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Soft strips of fabric.",
+      "explanation": "Mary wrapped Jesus in cloths.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q8",
+      "text": "Why did everyone have to travel to their hometown?",
+      "options": [
+        "To go to a party",
+        "To be counted",
+        "To visit family",
+        "To find jobs"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "A ruler wanted to know how many people were in his kingdom.",
+      "explanation": "A ruler wanted to count all the people, so everyone traveled to their hometown.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q9",
+      "text": "Why did Mary and Joseph end up where animals were kept?",
+      "options": [
+        "They liked animals",
+        "They were hiding",
+        "The town was very busy with nowhere to stay",
+        "Joseph built it himself"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Think about how crowded Bethlehem was.",
+      "explanation": "Bethlehem was VERY busy and there was nowhere else for them to stay.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q10",
+      "text": "How did the shepherds feel when the angel first appeared?",
+      "options": [
+        "Sleepy",
+        "Angry",
+        "Scared",
+        "Bored"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "The angel had to bring comfort with good news.",
+      "explanation": "The shepherds were scared, but the angel had good news for them.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q11",
+      "text": "The angel told the shepherds he had GOOD ______.",
+      "options": [
+        "food",
+        "news",
+        "sheep",
+        "gifts"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "It's something you hear or tell.",
+      "explanation": "The angel brought good news that the Savior had been born.",
+      "format": "fill-blank",
+      "category": "recall"
+    },
+    {
+      "id": "q12",
+      "text": "What did the shepherds do after they found baby Jesus?",
+      "options": [
+        "Went back to sleep quietly",
+        "Hid from everyone",
+        "Told everyone the wonderful news",
+        "Moved to Bethlehem"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "They were too excited to keep it a secret!",
+      "explanation": "The shepherds were so excited that they went and told everyone the wonderful news.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q13",
+      "text": "True or False: Suddenly there were LOTS of angels praising God.",
+      "options": [
+        "False",
+        "True",
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "One angel was joined by many more.",
+      "explanation": "True! After the angel spoke, many angels appeared and praised God.",
+      "format": "true-false",
+      "category": "recall"
+    },
+    {
+      "id": "q14",
+      "text": "Which book of the Bible tells the Christmas story we heard tonight (Luke 2:1-20)?",
+      "options": [
+        "Genesis",
+        "Luke",
+        "Psalms",
+        "Revelation"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "The first word of the reference.",
+      "explanation": "The story of Jesus' birth is found in the book of Luke, chapter 2.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q15",
+      "text": "What is a manger?",
+      "options": [
+        "A small boat",
+        "A feeding trough for animals",
+        "A shepherd's staff",
+        "A kind of blanket"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "Animals eat from it.",
+      "explanation": "A manger is like a little feeding trough for animals.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q16",
+      "text": "Jesus is God's greatest ______!",
+      "options": [
+        "king",
+        "gift",
+        "angel",
+        "story"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "You get one at Christmas!",
+      "explanation": "Jesus is God's greatest gift to us.",
+      "format": "fill-blank",
+      "category": "understanding"
+    },
+    {
+      "id": "q17",
+      "text": "Why did God send Jesus?",
+      "options": [
+        "Because He loves us",
+        "Because He was angry",
+        "Because He was bored",
+        "Because we earned it"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "Think about God's heart toward us.",
+      "explanation": "God sent Jesus because He loves us.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q18",
+      "text": "What did Jesus come to be for us?",
+      "options": [
+        "Our Savior",
+        "Our ruler who counts people",
+        "A shepherd of sheep only",
+        "A traveler"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "The angel called Him this to the shepherds.",
+      "explanation": "Jesus came to be our Savior and bring us back to God.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q19",
+      "text": "True or False: Christmas is really about getting presents.",
+      "options": [
+        "True",
+        "True",
+        "False",
+        "False"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Presents are fun, but what is Christmas REALLY about?",
+      "explanation": "False! Christmas is really about Jesus, the greatest gift ever given.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q20",
+      "text": "What brings us joy that lasts forever?",
+      "options": [
+        "Toys",
+        "Candy",
+        "Jesus",
+        "Snow"
+      ],
+      "correctIndex": 2,
+      "difficulty": "easy",
+      "hint": "We shouted this answer together!",
+      "explanation": "Jesus brings us lasting joy.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q21",
+      "text": "Jesus was born in a surprising place. What does this teach us about gifts?",
+      "options": [
+        "Only expensive gifts are good",
+        "Some of the best gifts come in unexpected packages",
+        "Gifts should be kept secret",
+        "Gifts are not important"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Think about the manger.",
+      "explanation": "Jesus, God's greatest gift, came in an unexpected way, showing that some of the best gifts appear in unexpected packages.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q22",
+      "text": "Jesus came to bring us back to ______.",
+      "options": [
+        "Bethlehem",
+        "God",
+        "school",
+        "the fields"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "He is our Savior who connects us to our Father in heaven.",
+      "explanation": "Jesus came to be our Savior and bring us back to God.",
+      "format": "fill-blank",
+      "category": "understanding"
+    },
+    {
+      "id": "q23",
+      "text": "True or False: The shepherds found baby Jesus just like the angel said.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 0,
+      "difficulty": "medium",
+      "hint": "God's messengers tell the truth!",
+      "explanation": "True! They found Jesus exactly as the angel said, which shows God keeps His word.",
+      "format": "true-false",
+      "category": "understanding"
+    },
+    {
+      "id": "q24",
+      "text": "What did God promise, and then do, at Christmas?",
+      "options": [
+        "He promised snow and sent it",
+        "He promised a Savior and sent Jesus",
+        "He promised a palace and built it",
+        "He promised a feast and held it"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Look at the prayer we prayed.",
+      "explanation": "God promised to send a Savior, and He kept His promise by sending Jesus.",
+      "format": "multiple-choice",
+      "category": "understanding"
+    },
+    {
+      "id": "q25",
+      "text": "How can we celebrate Jesus, like we did tonight?",
+      "options": [
+        "By singing songs about Him",
+        "By ignoring Him",
+        "By hiding presents",
+        "By complaining"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "We sang Silent Night and O Holy Night.",
+      "explanation": "Singing is one way we celebrate Jesus and remember how special His birth was.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q26",
+      "text": "A friend asks, 'What is Christmas really about?' What is the best answer?",
+      "options": [
+        "Getting lots of presents",
+        "Eating yummy food",
+        "Jesus, God's greatest gift",
+        "Decorating the tree"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Presents, food, and songs are fun, but there's something more important.",
+      "explanation": "Christmas is really about Jesus, who God sent because He loves us.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q27",
+      "text": "Like the shepherds, what can we do with the good news about Jesus?",
+      "options": [
+        "Keep it a secret",
+        "Forget about it",
+        "Share it with others",
+        "Wait until next year"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "The shepherds told everyone!",
+      "explanation": "The shepherds told everyone the wonderful news, and we can share the good news of Jesus too.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q28",
+      "text": "True or False: It is a good thing to thank God for sending Jesus.",
+      "options": [
+        "False",
+        "True",
+        "False",
+        "True"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "Our prayer said 'Thank you so much for loving us.'",
+      "explanation": "True! We thank God for loving us and sending Jesus, the greatest gift.",
+      "format": "true-false",
+      "category": "application"
+    },
+    {
+      "id": "q29",
+      "text": "Even with presents and parties, we can remember that Christmas is about ______.",
+      "options": [
+        "Jesus",
+        "snowballs",
+        "stockings",
+        "popcorn"
+      ],
+      "correctIndex": 0,
+      "difficulty": "easy",
+      "hint": "Our Big Idea!",
+      "explanation": "Christmas is about Jesus and what God did for us.",
+      "format": "fill-blank",
+      "category": "application"
+    },
+    {
+      "id": "q30",
+      "text": "Sometimes a gift looks plain or small. What can this remind us of?",
+      "options": [
+        "Plain gifts are never good",
+        "Jesus came in an unexpected way and is still the greatest gift",
+        "We should not say thank you",
+        "Only big gifts matter"
+      ],
+      "correctIndex": 1,
+      "difficulty": "hard",
+      "hint": "Think about a baby in a manger.",
+      "explanation": "Jesus was born in a humble, unexpected way, yet He is God's greatest gift. Great gifts can come in surprising packages.",
+      "format": "multiple-choice",
+      "category": "application"
+    },
+    {
+      "id": "q31",
+      "text": "Who told Mary she would give birth to God's Son?",
+      "options": [
+        "A shepherd",
+        "An angel",
+        "Joseph's friend",
+        "A ruler"
+      ],
+      "correctIndex": 1,
+      "difficulty": "medium",
+      "hint": "The same kind of messenger who visited the shepherds.",
+      "explanation": "An angel told Mary that she would give birth to God's Son and His name would be Jesus.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q32",
+      "text": "Which two songs did we sing during our Christmas Eve lesson?",
+      "options": [
+        "Jingle Bells and Frosty",
+        "Silent Night and O Holy Night",
+        "Joy to the World and Away in a Manger",
+        "Happy Birthday and Amen"
+      ],
+      "correctIndex": 1,
+      "difficulty": "easy",
+      "hint": "One is quiet and peaceful, and one is holy.",
+      "explanation": "We sang O Holy Night and Silent Night to remember the first Christmas.",
+      "format": "multiple-choice",
+      "category": "recall"
+    },
+    {
+      "id": "q33",
+      "text": "True or False: An angel said the baby's name would be Jesus.",
+      "options": [
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "correctIndex": 2,
+      "difficulty": "medium",
+      "hint": "Mary was told before He was born.",
+      "explanation": "True! The angel told Mary that her baby would be God's Son and His name would be Jesus.",
+      "format": "true-false",
+      "category": "recall"
+    }
+  ],
+  "termPairs": [
+    {
+      "term": "Jesus",
+      "definition": "God's greatest gift and our Savior",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Mary",
+      "definition": "The mother of baby Jesus",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Joseph",
+      "definition": "Traveled with Mary to Bethlehem",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Bethlehem",
+      "definition": "The town where Jesus was born",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Manger",
+      "definition": "A feeding trough for animals where Jesus was laid",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Shepherds",
+      "definition": "Men watching their sheep who heard the angel's good news",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Angel",
+      "definition": "A messenger from God who brought good news",
+      "difficulty": "easy"
+    },
+    {
+      "term": "Savior",
+      "definition": "Someone who saves us and brings us back to God",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Luke 2",
+      "definition": "The Bible chapter that tells the story of Jesus' birth",
+      "difficulty": "hard"
+    },
+    {
+      "term": "Silent Night",
+      "definition": "A peaceful song about the first Christmas night",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Big Idea",
+      "definition": "Jesus is God's greatest gift",
+      "difficulty": "medium"
+    },
+    {
+      "term": "Cloths",
+      "definition": "What Mary wrapped around baby Jesus",
+      "difficulty": "medium"
+    }
+  ],
+  "keyWords": [
+    {
+      "word": "JESUS",
+      "hint": "God's greatest gift",
+      "difficulty": "easy"
+    },
+    {
+      "word": "MARY",
+      "hint": "The mother of baby Jesus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "JOSEPH",
+      "hint": "He traveled with Mary to Bethlehem",
+      "difficulty": "easy"
+    },
+    {
+      "word": "ANGEL",
+      "hint": "A heavenly messenger who brought good news",
+      "difficulty": "easy"
+    },
+    {
+      "word": "MANGER",
+      "hint": "Where baby Jesus was laid",
+      "difficulty": "easy"
+    },
+    {
+      "word": "SHEPHERDS",
+      "hint": "They watched sheep in the fields at night",
+      "difficulty": "medium"
+    },
+    {
+      "word": "BETHLEHEM",
+      "hint": "The town where Jesus was born",
+      "difficulty": "medium"
+    },
+    {
+      "word": "SAVIOR",
+      "hint": "What Jesus came to be for us",
+      "difficulty": "medium"
+    },
+    {
+      "word": "CHRISTMAS",
+      "hint": "The day we celebrate Jesus' birth",
+      "difficulty": "medium"
+    },
+    {
+      "word": "GIFT",
+      "hint": "Jesus is God's greatest one",
+      "difficulty": "easy"
+    },
+    {
+      "word": "SHEEP",
+      "hint": "Animals the shepherds were watching",
+      "difficulty": "easy"
+    },
+    {
+      "word": "GOOD NEWS",
+      "hint": "What the angel told the shepherds",
+      "difficulty": "medium"
+    },
+    {
+      "word": "CANDLE",
+      "hint": "We held a battery-operated one while singing",
+      "difficulty": "easy"
+    },
+    {
+      "word": "SILENT NIGHT",
+      "hint": "A peaceful Christmas song we sang",
+      "difficulty": "hard"
+    },
+    {
+      "word": "LOVE",
+      "hint": "The reason God sent Jesus",
+      "difficulty": "easy"
+    },
+    {
+      "word": "PRAISE",
+      "hint": "What the many angels did for God",
+      "difficulty": "hard"
+    }
+  ],
+  "story": {
+    "summary": "A ruler wanted to count everyone in his kingdom, so Mary and Joseph traveled to Bethlehem. The town was busy, so they stayed where animals were kept, and baby Jesus was born and laid in a manger. That night, an angel told frightened shepherds the good news that the Savior had been born, and many angels praised God. The shepherds hurried to Bethlehem, found Jesus just as the angel said, and told everyone. Jesus is God's greatest gift!",
+    "scenes": [
+      {
+        "title": "The Journey to Bethlehem",
+        "description": "A ruler wanted to count everyone, so Mary and Joseph traveled to Bethlehem. An angel had told Mary she would give birth to God's Son, Jesus.",
+        "questionIds": [
+          "q2",
+          "q8",
+          "q31",
+          "q33"
+        ]
+      },
+      {
+        "title": "No Room in Town",
+        "description": "Bethlehem was very busy with nowhere to stay, so Mary and Joseph ended up in a place where animals were kept.",
+        "questionIds": [
+          "q9",
+          "q5",
+          "q21"
+        ]
+      },
+      {
+        "title": "A Baby in a Manger",
+        "description": "Baby Jesus was born! Mary wrapped Him in cloths and laid Him in a manger, a feeding trough for animals.",
+        "questionIds": [
+          "q3",
+          "q7",
+          "q15",
+          "q30"
+        ]
+      },
+      {
+        "title": "Angels and Shepherds",
+        "description": "Shepherds were watching sheep when an angel appeared. They were scared, but the angel brought good news that the Savior was born, and many angels praised God.",
+        "questionIds": [
+          "q4",
+          "q6",
+          "q10",
+          "q11",
+          "q13",
+          "q14"
+        ]
+      },
+      {
+        "title": "Spreading the Joy",
+        "description": "The shepherds hurried to find Jesus, found Him just as the angel said, and told everyone the wonderful news.",
+        "questionIds": [
+          "q12",
+          "q23",
+          "q27"
+        ]
+      },
+      {
+        "title": "God's Greatest Gift",
+        "description": "Jesus is God's greatest gift, sent because He loves us to be our Savior. We celebrate Him with songs, thanks, and sharing the news.",
+        "questionIds": [
+          "q1",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q22",
+          "q24",
+          "q25",
+          "q26",
+          "q28",
+          "q29",
+          "q32"
+        ]
+      }
+    ]
+  }
+}
